@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 14:56">
+<yml_catalog date="2026-12-07 16:56">
   <shop>
     <name>BETORI</name>
     <company>BETORI Store</company>
@@ -7946,7 +7946,7 @@
         <picture>https://cdn.shopify.com/s/files/1/0673/2559/1652/files/2024-12-12_15.57.45.jpg?v=1763572372</picture>
         <vendor>BETORI</vendor>
         <article>UGP39KE</article>
-        <stock_quantity>21</stock_quantity>
+        <stock_quantity>20</stock_quantity>
         <name_ua>BETORI Угги висока платформа кемел жіночі розмір 39</name_ua>
         <name>BETORI Угги висока платформа кемел жіночі розмір 39</name>
         <description_ua><![CDATA[Теплі та зручні уггі - ідеальний варіант взуття на холодну осінь та зиму. Основний матеріал: еко-замш + еко-хутроПідошва: філайт (доволі легка та гнучка)Висота підошви: 4 смВисота загалом (з підошвою): 15 смБез написів та логотипівРозмір в розмір]]></description_ua>
@@ -11028,7 +11028,7 @@
         <description><![CDATA[Подаруй собі комфорт і тепло в ці холодні дні разом із класичними угами✨ Основний матеріал: натуральна замша + еко хутроБез написів та логотипівРозмір в розмір]]></description>
         <param name="Розмір">36</param>
       </offer>
-      <offer id="67937793638500" available="true">
+      <offer id="67937793638500" available="false">
         <url>https://betoristore.com.ua/products/%D1%83%D0%B3%D0%B8-%D0%BA%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B5%D0%B2%D1%96-%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BC%D1%88%D0%B0</url>
         <price>1990.00</price>
         <currencyId>UAH</currencyId>
@@ -11038,7 +11038,7 @@
         <picture>https://cdn.shopify.com/s/files/1/0673/2559/1652/files/IMG_4842.heic?v=1793605430</picture>
         <vendor>BETORI</vendor>
         <article>UGG37BR</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Уги коричневі натуральна замша розмір 37</name_ua>
         <name>Уги коричневі натуральна замша розмір 37</name>
         <description_ua><![CDATA[Подаруй собі комфорт і тепло в ці холодні дні разом із класичними угами✨ Основний матеріал: натуральна замша + еко хутроБез написів та логотипівРозмір в розмір]]></description_ua>
